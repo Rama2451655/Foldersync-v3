@@ -1,0 +1,7 @@
+<resources>
+    <color name="page_bg">#101419</color>
+    <color name="card_stroke">#2A323C</color>
+    <color name="sel_bg">#1B2D3F</color>
+    <color name="text_secondary">#9AA7B5</color>
+    <color name="success">#4CC38A</color>
+</resources>
